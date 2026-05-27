@@ -1,0 +1,6 @@
+DirectoryIndex portal.php
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^index\.php$ portal.php [L,QSA]
+</IfModule>
